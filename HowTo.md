@@ -1,0 +1,1 @@
+[HowTo](http://code.google.com/p/doom-for-android/wiki/HowTo) stub
